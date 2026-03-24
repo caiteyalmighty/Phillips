@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maintenance Request</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 520px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 24px;
+  text-align: center;
+}
+
+p.subtitle {
+  text-align: center;
+  color: #666;
+  margin-top: -8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #d0d5da;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #2f6fed;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.footer-note {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  margin-top: 16px;
+}
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Maintenance Request</h1>
+    <p class="subtitle">Submit an issue and we’ll take care of it</p><!--
+  HOW TO USE:
+  1. Replace the email address in the form action URL below.
+  2. This uses FormSubmit (free) to send form results to email.
+  3. First submission will ask you to confirm the email.
+-->
+
+<form action="https://formsubmit.co/YOUREMAIL@example.com" method="POST">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_subject" value="New Maintenance Request">
+
+  <label for="name">Full Name</label>
+  <input type="text" id="name" name="Name" required>
+
+  <label for="address">Property Address</label>
+  <input type="text" id="address" name="Address" required>
+
+  <label for="phone">Phone Number</label>
+  <input type="tel" id="phone" name="Phone" required>
+
+  <label for="issue">Describe the Issue</label>
+  <textarea id="issue" name="Issue" required></textarea>
+
+  <button type="submit">Submit Request</button>
+</form>
+
+<div class="footer-note">
+  Please include as much detail as possible.
+</div>
+
+  </div>
+</body>
+</html>
